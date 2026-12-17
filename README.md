@@ -1,21 +1,30 @@
-# Hello 👋, I'm Kirubel
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <img alt="ሰላም (selam, hello in Amharic). I'm Kirubel, a full-stack engineer in Addis Ababa, Ethiopia." src="./assets/header-light.svg" width="100%">
+</picture>
 
-# 💫 About Me:
-- 👨‍💻 Full-Stack Engineer
-- 🔭 Working on: AI-powered automation workflows
+I build web products with Django and React, and the LLM agents that work inside them. The part I enjoy most is debugging: finding out why something broke, then writing the test that keeps it fixed.
 
+#### Now
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kirubel-sentayehu-2ab782170)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:kirubel.s.tadesse@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?logo=telegram&logoColor=white)](https://t.me/kira_dev_codes)
-[![X](https://img.shields.io/badge/X-%23000000.svg?logo=x&logoColor=white)](https://x.com/kira_dev_codes)
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=youtube&logoColor=white)](https://youtube.com/@kira-codes)
-[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=tiktok&logoColor=white)](https://tiktok.com/@kira_codes)
+- Building AI agents for MercadoLibre sellers at [Manifest Automation](https://manifestautomation.com/)
+- Studying for an MSc in Artificial Intelligence at Addis Ababa University
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) **![Supabase](https://img.shields.io/badge/Supabase-%233ECF8E.svg?style=for-the-badge&logo=supabase&logoColor=white) ![Better Auth](https://img.shields.io/badge/Better--Auth-%23202D3F.svg?style=for-the-badge&logoColor=white)** ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+#### Open source
 
+17 merged pull requests in [farm.js](https://github.com/farming-labs/farm.js/pulls?q=is%3Apr+author%3Akira-1011+is%3Amerged) and 2 in [better-auth](https://github.com/better-auth/better-auth/pulls?q=is%3Apr+author%3Akira-1011+is%3Amerged).
+
+#### Side projects
+
+- [**DocuFinance**](https://financial-document-analyzer-self.vercel.app/) turns bank statements, invoices and receipts into structured data. [Code](https://github.com/kira-1011/financial-document-analyzer)
+- [**StackLens**](https://stacklens-beta.vercel.app/) takes a URL and shows the tech stack behind the page.
+- [**bills.**](https://bills.afrosighttech.com/) sends reminders for recurring bills by email or Telegram.
+
+#### Stack
+
+`Python` `Django` `FastAPI` `Celery` `TypeScript` `React` `Next.js` `Node.js` `PostgreSQL` `Redis` `Docker` `Tailwind CSS` `OpenAI Agents SDK` `MCP`
 
 ---
-[![](https://visitcount.itsvg.in/api?id=kira-1011&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<sub>[kiracodes.dev](https://kiracodes.dev) · [LinkedIn](https://www.linkedin.com/in/kirubel-sentayehu-2ab782170/) · [X](https://x.com/kira_dev_codes) · [YouTube](https://youtube.com/@kira-codes) · [TikTok](https://tiktok.com/@kira_codes) · [Telegram](https://t.me/kira_dev_codes) · [Email](mailto:kirubel.s.tadesse@gmail.com)</sub>
