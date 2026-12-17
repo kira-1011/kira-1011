@@ -19,7 +19,6 @@ I build web products with Django and React, and the LLM agents that work inside 
 #### Now
 
 - Building AI agents for MercadoLibre sellers at [Manifest Automation](https://manifestautomation.com/)
-- Studying for an MSc in Artificial Intelligence at Addis Ababa University
 
 #### Open source
 
