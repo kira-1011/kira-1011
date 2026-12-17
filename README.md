@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="I'm Kirubel, a full-stack engineer in Addis Ababa, Ethiopia." src="./assets/header-light.svg" width="100%">
+  <img alt="I'm Kirubel, a full-stack engineer." src="./assets/header-light.svg" width="100%">
 </picture>
 
 I build web products with Django and React, and the LLM agents that work inside them. The part I enjoy most is debugging: finding out why something broke, then writing the test that keeps it fixed.
