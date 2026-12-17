@@ -6,6 +6,16 @@
 
 I build web products with Django and React, and the LLM agents that work inside them. The part I enjoy most is debugging: finding out why something broke, then writing the test that keeps it fixed.
 
+<a href="https://kiracodes.dev"><img src="./assets/icons/globe.svg" width="22" height="22" alt="kiracodes.dev" title="kiracodes.dev"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/kirubel-sentayehu-2ab782170/"><img src="./assets/icons/linkedin.svg" width="22" height="22" alt="LinkedIn" title="LinkedIn"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://x.com/kira_dev_codes"><img src="./assets/icons/x.svg" width="22" height="22" alt="X" title="X"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://youtube.com/@kira-codes"><img src="./assets/icons/youtube.svg" width="22" height="22" alt="YouTube" title="YouTube"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://tiktok.com/@kira_codes"><img src="./assets/icons/tiktok.svg" width="22" height="22" alt="TikTok" title="TikTok"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://t.me/kira_dev_codes"><img src="./assets/icons/telegram.svg" width="22" height="22" alt="Telegram" title="Telegram"></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:kirubel.s.tadesse@gmail.com"><img src="./assets/icons/mail.svg" width="22" height="22" alt="Email" title="Email"></a>
+
+#### Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cdjango%2Cfastapi%2Cts%2Creact%2Cnextjs%2Cnodejs%2Cpostgres%2Credis%2Cdocker%2Ctailwind%2Cgithubactions%2Cvercel%2Ccs&perline=14&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cdjango%2Cfastapi%2Cts%2Creact%2Cnextjs%2Cnodejs%2Cpostgres%2Credis%2Cdocker%2Ctailwind%2Cgithubactions%2Cvercel%2Ccs&perline=14&theme=light">
+  <img alt="Python, Django, FastAPI, TypeScript, React, Next.js, Node.js, PostgreSQL, Redis, Docker, Tailwind CSS, GitHub Actions, Vercel, C#" src="https://skillicons.dev/icons?i=py,django,fastapi,ts,react,nextjs,nodejs,postgres,redis,docker,tailwind,githubactions,vercel,cs&perline=14&theme=light">
+</picture>
+
 #### Now
 
 - Building AI agents for MercadoLibre sellers at [Manifest Automation](https://manifestautomation.com/)
@@ -19,12 +29,4 @@ I build web products with Django and React, and the LLM agents that work inside 
 
 - [**DocuFinance**](https://financial-document-analyzer-self.vercel.app/) turns bank statements, invoices and receipts into structured data. [Code](https://github.com/kira-1011/financial-document-analyzer)
 - [**StackLens**](https://stacklens-beta.vercel.app/) takes a URL and shows the tech stack behind the page.
-- [**bills.**](https://bills.afrosighttech.com/) sends reminders for recurring bills by email or Telegram.
-
-#### Stack
-
-`Python` `Django` `FastAPI` `Celery` `TypeScript` `React` `Next.js` `Node.js` `PostgreSQL` `Redis` `Docker` `Tailwind CSS` `OpenAI Agents SDK` `MCP`
-
----
-
-<sub>[kiracodes.dev](https://kiracodes.dev) · [LinkedIn](https://www.linkedin.com/in/kirubel-sentayehu-2ab782170/) · [X](https://x.com/kira_dev_codes) · [YouTube](https://youtube.com/@kira-codes) · [TikTok](https://tiktok.com/@kira_codes) · [Telegram](https://t.me/kira_dev_codes) · [Email](mailto:kirubel.s.tadesse@gmail.com)</sub>
+- [**bills.**](https://bills.afrosighttech.com/) sends reminders for recurring and one-off bills by email or Telegram.
